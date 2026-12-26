@@ -1,4 +1,4 @@
-const CACHE_NAME = 'optometry-quiz-v1';
+const CACHE_NAME = 'optometry-quiz-v2';
 const ASSETS = ['./', './index.html', './manifest.json'];
 
 self.addEventListener('install', (event) => {

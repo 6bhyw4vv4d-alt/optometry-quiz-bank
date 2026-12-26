@@ -9,7 +9,7 @@
   <meta name="apple-mobile-web-app-title" content="眼视光刷题宝典" />
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231677ff'/%3E%3Ccircle cx='32' cy='32' r='15' fill='none' stroke='%23ffffff' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23ffffff'/%3E%3C/svg%3E" />
-  <title>眼视光初级刷题宝典（第9–64题）</title>
+  <title>眼视光初级刷题宝典（共57题）</title>
   <style>
     :root {
       --bg: #f3f6fb;
@@ -1134,7 +1134,7 @@
         <div class="home-top-row">
           <div>
             <h1 class="brand-title">眼视光初级刷题宝典</h1>
-            <div class="brand-sub">第 9–64 题复习合集 · 共 55 题 · 支持离线刷题</div>
+            <div class="brand-sub">第 9–64 题 + 检影补充 · 共 57 题 · 支持离线刷题</div>
           </div>
           <div class="hero-actions">
             <button class="hero-icon-btn" id="btn-share" title="分享链接">
@@ -1160,7 +1160,7 @@
         </div>
         <div class="stats-grid">
           <div class="stat-item">
-            <div class="stat-val" id="stat-done">0 / 55</div>
+            <div class="stat-val" id="stat-done">0 / 57</div>
             <div class="stat-name">已刷题数</div>
           </div>
           <div class="stat-item">
@@ -1185,7 +1185,7 @@
               <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
             </div>
             <div class="hero-mode-title">顺序练习</div>
-            <div class="hero-mode-desc" id="seq-resume-desc">共 55 题 · 逐题突破</div>
+            <div class="hero-mode-desc" id="seq-resume-desc">共 57 题 · 逐题突破</div>
           </button>
 
           <button class="hero-mode-card exam" id="btn-open-exam">
@@ -1236,10 +1236,13 @@
           <div class="section-title">专项强化</div>
           <div class="chip-list">
             <button class="filter-chip" id="btn-start-study">
-              背题模式 <span class="cnt">55题</span>
+              背题模式 <span class="cnt">57题</span>
+            </button>
+            <button class="filter-chip" id="btn-start-retinoscopy">
+              检影专项 <span class="cnt" id="cnt-retinoscopy">6题</span>
             </button>
             <button class="filter-chip" id="btn-start-unanswered">
-              只刷未做 <span class="cnt" id="cnt-unanswered">55题</span>
+              只刷未做 <span class="cnt" id="cnt-unanswered">57题</span>
             </button>
             <button class="filter-chip" id="btn-start-calc">
               计算/公式题 <span class="cnt">4题</span>
@@ -1370,7 +1373,7 @@
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
           </button>
         </div>
-        <div class="topbar-title">高频速记表（55题）</div>
+        <div class="topbar-title">高频速记表（57题）</div>
         <div class="topbar-right">
           <button class="pill-btn" id="btn-blind-toggle">遮挡答案</button>
         </div>
@@ -1408,7 +1411,7 @@
         <div style="font-size:18px;font-weight:800;margin-bottom:6px">选择模拟考试模式</div>
         <div style="font-size:13px;color:var(--text-2);margin-bottom:16px">交卷后自动评分并收录错题，90 分及以上及格。</div>
         <div class="btn-stack">
-          <button class="full-btn primary" id="btn-exam-55">全真模拟 · 55 题（30 分钟）</button>
+          <button class="full-btn primary" id="btn-exam-55">全真模拟 · 57 题（30 分钟）</button>
           <button class="full-btn soft" id="btn-exam-25">快速模拟 · 随机 25 题（15 分钟）</button>
           <button class="full-btn outline" id="btn-exam-cancel">取消</button>
         </div>
@@ -1682,28 +1685,32 @@
         stem: "检影从原理上来讲是方法测（ ）。",
         options: ["检查者的远点", "被检者的远点", "检查者的近点", "被检者的人工远点"],
         answer: 1,
-        keyword: "测被检者远点"
+        keyword: "测被检者远点",
+        topic: "检影"
       },
       {
         id: 40,
         stem: "检影时顺动一般加用的镜片是（ ）。",
         options: ["凸透镜", "凹透镜", "柱镜", "棱镜"],
         answer: 0,
-        keyword: "顺动加凸透镜"
+        keyword: "顺动加凸透镜",
+        topic: "检影"
       },
       {
         id: 41,
         stem: "接近中和点时，试镜镜片镜度约为（ ）。",
         options: ["1.00DS", "0.75DS", "0.50DS", "0.25DS"],
         answer: 3,
-        keyword: "0.25D"
+        keyword: "0.25D",
+        topic: "检影"
       },
       {
         id: 42,
         stem: "关于使用检影镜前后移动工作距离直接找到真实远点的说法正确的是（ ）。",
         options: ["只有正视才可能", "只有中、高度近视才有可能", "只有近视才可能", "只有散光才有可能"],
         answer: 1,
-        keyword: "中高度近视"
+        keyword: "中高度近视",
+        topic: "检影"
       },
       {
         id: 43,
@@ -1877,6 +1884,32 @@
         keyword: "0D",
         isCalc: true,
         explanation: "按 Hofstetter 年龄与调节幅度公式计算：最小调节幅度 = 15 - 0.25×年龄；平均调节幅度 = 18.5 - 0.30×年龄；最大调节幅度 = 25 - 0.40×年龄。代入 80 岁：最小 = 15 - 20 = -5.00D；平均 = 18.5 - 24 = -5.50D；最大 = 25 - 32 = -7.00D。调节幅度不能为负数，算出负值时按 0D 处理，所以答案为 A。也可查 Donder 表，75 岁调节幅度已为 0.00D，80 岁按 0D 处理。"
+      },
+      {
+        id: 65,
+        stem: "检影验光时，当检影状态是否已达中和点难以确定时，下列用于鉴别中和点现象的检影方法正确的是（ ）。",
+        options: [
+          "加-0.75DS 镜片为顺动，改加+0.75DS 镜片为逆动，说明原检影状态已达中和点",
+          "在原检影距离基础上，缩短距离为顺动，增加距离为逆动，说明原检影状态已达中和点",
+          "加-0.25DS 镜片为逆动，改加+0.25DS 镜片为顺动，说明原检影状态已达中和点",
+          "在原检影距离基础上，缩短距离为逆动，增加距离为顺动，说明原检影状态已达中和点"
+        ],
+        answer: 1,
+        keyword: "缩距顺动、增距逆动",
+        topic: "检影"
+      },
+      {
+        id: 66,
+        stem: "用检影镜进行检影时，如发现有散光，可通过（ ）三种现象确定两条主子午线的方向。",
+        options: [
+          "破裂、剪动、厚度",
+          "顺动、剪动、中和",
+          "逆动、剪动、顺动",
+          "破裂、中和、逆动"
+        ],
+        answer: 0,
+        keyword: "破裂、剪动、厚度",
+        topic: "检影"
       }
     ];
 
@@ -2005,6 +2038,7 @@
 
       $("cnt-unanswered").textContent = `${total - done}题`;
       $("cnt-tips").textContent = `${QUESTIONS.filter((q) => q.tip).length}题`;
+      $("cnt-retinoscopy").textContent = `${QUESTIONS.filter((q) => q.topic === "检影").length}题`;
 
       // Exam history
       const hCard = $("history-card");
@@ -2128,6 +2162,7 @@
 
       // Tags
       const tags = [`<span class="q-tag">单选题</span>`, `<span class="q-tag gray">原第 ${q.id} 题</span>`];
+      if (q.topic) tags.push(`<span class="q-tag">${q.topic}</span>`);
       if (q.isCalc) tags.push(`<span class="q-tag purple">计算/公式</span>`);
       if (q.tip) tags.push(`<span class="q-tag amber">含原资料提示</span>`);
       $("q-tags").innerHTML = tags.join("");
@@ -2523,9 +2558,12 @@
     $("btn-start-study").addEventListener("click", () => {
       startSession("study", QUESTIONS, { studyMode: true });
     });
+    $("btn-start-retinoscopy").addEventListener("click", () => {
+      startSession("retinoscopy", QUESTIONS.filter((q) => q.topic === "检影"));
+    });
     $("btn-start-unanswered").addEventListener("click", () => {
       const list = QUESTIONS.filter((q) => state.answers[q.id] === undefined);
-      startSession("unanswered", list, { emptyMsg: "所有 55 道题都已刷完！" });
+      startSession("unanswered", list, { emptyMsg: `所有 ${QUESTIONS.length} 道题都已刷完！` });
     });
     $("btn-start-calc").addEventListener("click", () => {
       startSession("calc", QUESTIONS.filter((q) => q.isCalc));
